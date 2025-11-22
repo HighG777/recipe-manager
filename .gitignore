@@ -1,0 +1,40 @@
+# .gitignore for Recipe Manager
+# This file goes in: recipe-manager/.gitignore
+
+# Environment variables (contains API keys!)
+.env
+.env.local
+server/.env
+server/.env.local
+server/.env.production.local
+
+# Note: .env.production is NOT ignored - it's a template without secrets
+
+# Dependencies
+node_modules/
+server/node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor directories and files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Package lock files (optional)
+package-lock.json
+server/package-lock.json
