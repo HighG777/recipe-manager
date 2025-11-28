@@ -7,7 +7,7 @@ import {
 } from 'lucide-react';
 
 // API URL from environment variables (falls back to localhost for development)
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:3001';
+const API_URL =  'https://recipe-manager-cyaw.onrender.com';
 
 // Animated cooking loader component
 const CookingLoader = () => (
